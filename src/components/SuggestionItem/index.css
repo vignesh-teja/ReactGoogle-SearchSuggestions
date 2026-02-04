@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.suggestion-item {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.search-item {
+  font-family: Roboto;
+  font-size: 16px;
+  align-self: flex-start;
+  color: #475569;
+}
+
+.arrow-icon {
+  height: 15px;
+  padding-right: 5px;
+  align-self: flex-end;
+}
+
+button {
+  height: 35px;
+  background-color: #ffffff;
+  border: 0px;
+  cursor: pointer;
+  outline: none;
+}
